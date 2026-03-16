@@ -1,0 +1,98 @@
+
+        /* =============================
+   PALETA PRINCIPAL (VERDE PET)
+   Verde: #2ECC71
+   Verde escuro: #27AE60
+   Laranja destaque: #F39C12
+   Fundo: #F5F5F5
+   Texto: #333333
+
+   PALETA ALTERNATIVA (AZUL PET)
+   Azul principal: #3498DB
+   Azul escuro: #21618C
+   Laranja destaque: #F39C12
+   Fundo: #F4F6F7
+   Texto: #2C3E50
+   ============================= */
+
+/* Reset */
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #F5F5F5; /* fundo claro */
+            color: #333333; /* texto principal */
+            line-height: 1.6;
+        }
+
+        header{
+            background-color: #3498DB; /* azul principal */
+            padding: 30px 0;
+            margin: 0;
+        }
+
+        header img{
+            max-width: 300px;
+            display: block;
+            margin: 0 auto;
+        }
+
+        h1{
+            font-size: 52px;
+            color: #3498DB; /* destaque azul */
+            text-align: center;
+            margin: 30px 0 20px;
+        }
+
+        h2{
+            font-size: 32px;
+            color: #21618C; /* mais pra azul mais escuro */
+            margin: 30px 0 15px;
+        }
+
+        p{
+            font-size: 20px;
+            margin-bottom: 15px;
+        }
+
+        .container{
+            max-width: 1000px;
+            margin: 0 auto;
+            background-color: #F4F6F7; /* cartões brancos */
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        }
+
+        footer{
+            background-color: #333333; /* rodapé escuro */
+            color: #2C3E50;
+            text-align: center;
+            padding: 30px 10px;
+            margin-top: 40px;
+        }
+
+        footer h2{
+            color: #F39C12; /* laranja destaque */
+        }
+
+        footer p{
+            font-size: 18px;
+        }
+
+        footer h6{
+            margin-top: 10px;
+            font-size: 14px;
+            color: #CCCCCC;
+        }
+
+        div{
+            display: block;
+            margin: 0 auto;
+            text-align: justify;
+            width: 70%;
+        }
